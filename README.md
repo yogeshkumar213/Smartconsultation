@@ -52,3 +52,19 @@ Patient (React UI)
 | **Database** | MongoDB |
 | **AI / ML** | OpenAI Whisper, Llama 3.1 |
 | **Cloud** | AWS (S3, Textract, IAM), Vercel |
+
+⚙️ Local Setup
+# 1. Clone the repository
+git clone [https://github.com/yogeshkumar213/Smartconsultation.git](https://github.com/yogeshkumar213/Smartconsultation.git)
+cd Smartconsultation
+
+# 2. Backend setup
+cd backend
+npm install
+# Add your .env file (MongoDB URI, AWS keys, OpenAI API key, etc.)
+npm start
+
+# 3. Frontend setup
+cd ../frontend
+npm install
+npm run dev
