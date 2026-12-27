@@ -1,4 +1,4 @@
-# Dozify — Smart AI-Powered Pre-Consultation System
+# Dozify (Smartconsultation) — Smart AI-Powered Pre-Consultation System
 
 **MERN • AI • Cloud • Healthcare**
 
